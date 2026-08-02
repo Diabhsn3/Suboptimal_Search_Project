@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\small
+\begin{tabular}{llrr}
+\toprule
+Domain & Solver & Runtime [s] & Expanded \\
+\midrule
+Weighted Pancake (N=10) & A*$_\varepsilon$-$d$ & 0.169 $\pm$ 0.084 & 3672 $\pm$ 1319 \\
+Weighted Pancake (N=10) & A*$_\varepsilon$-$h$ & 0.187 $\pm$ 0.054 & 5031 $\pm$ 1314 \\
+Weighted Pancake (N=10) & EES & 0.003 $\pm$ 0.000 & 46 $\pm$ 7 \\
+\midrule
+Weighted Pancake (N=11) & A*$_\varepsilon$-$d$ & 0.944 $\pm$ 0.404 & 2.01E+4 $\pm$ 8.5E+3 \\
+Weighted Pancake (N=11) & A*$_\varepsilon$-$h$ & 1.33 $\pm$ 0.60 & 2.42E+4 $\pm$ 8.9E+3 \\
+Weighted Pancake (N=11) & EES & 0.004 $\pm$ 0.001 & 55 $\pm$ 11 \\
+\midrule
+Weighted Pancake (N=12) & A*$_\varepsilon$-$d$ & 5.76 $\pm$ 1.93 & 8.01E+4 $\pm$ 2.6E+4 \\
+Weighted Pancake (N=12) & A*$_\varepsilon$-$h$ & 5.60 $\pm$ 1.83 & 8.85E+4 $\pm$ 2.5E+4 \\
+Weighted Pancake (N=12) & EES & 0.009 $\pm$ 0.002 & 91 $\pm$ 16 \\
+\midrule
+15-Puzzle (unit) & A*$_\varepsilon$-$d$ & 0.171 $\pm$ 0.098 & 9064 $\pm$ 5133 \\
+15-Puzzle (unit) & A*$_\varepsilon$-$h$ & 0.173 $\pm$ 0.100 & 9064 $\pm$ 5133 \\
+15-Puzzle (unit) & EES & 0.038 $\pm$ 0.011 & 1048 $\pm$ 289 \\
+\midrule
+Weighted Grid (25x25) & A*$_\varepsilon$-$d$ & 0.004 $\pm$ 0.001 & 757 $\pm$ 190 \\
+Weighted Grid (25x25) & A*$_\varepsilon$-$h$ & 0.002 $\pm$ 0.001 & 417 $\pm$ 105 \\
+Weighted Grid (25x25) & EES & 0.001 $\pm$ 0.000 & 105 $\pm$ 12 \\
+\bottomrule
+\end{tabular}
+\caption{Runtime and expansions for the focal solvers at $w{=}2$ (mean $\pm$ s.e., solved runs). Runtime tracks expansions; we interpret wall-clock cautiously (pure-Python).}
+\label{tab:runtime}
+\end{table}

@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\setlength{\tabcolsep}{5pt}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Solver / Ordering Function & Solution Cost & Subopt. ($C/C^*$) & Nodes Generated & Nodes Expanded & Runtime [s] \\
+\midrule
+A*opt [optimal] & 80.92 $\pm$ 2.00 & 1.000 & 4.05E+5 $\pm$ 1.1E+5 & 6.83E+4 $\pm$ 2.2E+4 & 2.01 $\pm$ 0.69 \\
+\midrule
+GBFS ($f{=}h$, unbounded) & 105.88 $\pm$ 3.67 & 1.315 $\pm$ 0.039 & 115 $\pm$ 5 & 13 $\pm$ 1 & 0.000 $\pm$ 0.000 \\
+WA* ($w{=}1.5$) & 80.92 $\pm$ 2.00 & 1.000 $\pm$ 0.000 & 5.13E+4 $\pm$ 1.9E+4 & 7254 $\pm$ 2896 & 0.209 $\pm$ 0.091 \\
+WA* ($w{=}2$) & 81.12 $\pm$ 2.01 & 1.002 $\pm$ 0.001 & 6577 $\pm$ 2591 & 822 $\pm$ 341 & 0.022 $\pm$ 0.009 \\
+WA* ($w{=}3$) & 88.88 $\pm$ 2.49 & 1.099 $\pm$ 0.016 & 540 $\pm$ 122 & 61 $\pm$ 14 & 0.001 $\pm$ 0.000 \\
+A*$_\varepsilon$-$d$ ($w{=}1.5$) & 81.16 $\pm$ 2.03 & 1.003 $\pm$ 0.002 & 2.88E+5 $\pm$ 7.9E+4 & 4.56E+4 $\pm$ 1.4E+4 & 1.97 $\pm$ 0.61 \\
+A*$_\varepsilon$-$h$ ($w{=}1.5$) & 81.08 $\pm$ 2.02 & 1.002 $\pm$ 0.001 & 2.98E+5 $\pm$ 9.0E+4 & 4.68E+4 $\pm$ 1.6E+4 & 2.11 $\pm$ 0.69 \\
+EES ($w{=}1.5$) & 85.56 $\pm$ 2.40 & 1.056 $\pm$ 0.011 & 5210 $\pm$ 1050 & 634 $\pm$ 134 & 0.056 $\pm$ 0.016 \\
+A*$_\varepsilon$-$d$ ($w{=}2$) & 83.08 $\pm$ 1.96 & 1.028 $\pm$ 0.008 & 1.33E+5 $\pm$ 5.3E+4 & 2.01E+4 $\pm$ 8.5E+3 & 0.944 $\pm$ 0.404 \\
+A*$_\varepsilon$-$h$ ($w{=}2$) & 82.96 $\pm$ 2.08 & 1.026 $\pm$ 0.010 & 1.63E+5 $\pm$ 5.6E+4 & 2.42E+4 $\pm$ 8.9E+3 & 1.33 $\pm$ 0.60 \\
+EES ($w{=}2$) & 88.80 $\pm$ 2.29 & 1.099 $\pm$ 0.015 & 494 $\pm$ 95 & 55 $\pm$ 11 & 0.004 $\pm$ 0.001 \\
+A*$_\varepsilon$-$d$ ($w{=}3$) & 98.08 $\pm$ 2.90 & 1.215 $\pm$ 0.027 & 1456 $\pm$ 1140 & 183 $\pm$ 147 & 0.006 $\pm$ 0.004 \\
+A*$_\varepsilon$-$h$ ($w{=}3$) & 99.32 $\pm$ 2.38 & 1.237 $\pm$ 0.029 & 834 $\pm$ 483 & 101 $\pm$ 59 & 0.004 $\pm$ 0.002 \\
+EES ($w{=}3$) & 100.56 $\pm$ 3.08 & 1.249 $\pm$ 0.036 & 170 $\pm$ 12 & 19 $\pm$ 1 & 0.001 $\pm$ 0.000 \\
+\bottomrule
+\end{tabular}
+\caption{Weighted Pancake (N=11): mean $\pm$ standard error over 25 instances (solved runs only; optimal $C^*$ mean $= 80.9$). Node counts use scientific notation above $10^4$. GBFS is unbounded; all other solvers are $w$-bounded.}
+\label{tab:pancake11}
+\end{table*}

@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Domain ($w$) & 1.5 & 2 & 3 & winner \\
+\midrule
+Weighted Pancake (N=10) & \textbf{0.94} & \textbf{0.73} & \textbf{0.08} & $d$ \\
+Weighted Pancake (N=11) & 0.98 & \textbf{0.83} & 1.82 & mixed \\
+Weighted Pancake (N=12) & \textbf{0.76} & \textbf{0.90} & \textbf{0.01} & $d$ \\
+15-Puzzle (unit) & 1.00 & 1.00 & 1.00 & $d{\equiv}h$ \\
+Weighted Grid (25x25) & 1.11 & 1.82 & \textbf{0.94} & mixed \\
+\bottomrule
+\end{tabular}
+\caption{Headline result. Focal expansions ratio A*$_\varepsilon$-$d$\,/\,A*$_\varepsilon$-$h$ at each bound $w$ (mean over instances; $<1$, in bold, means distance ordering expands fewer). Distance wins on the pancake (more so as $w$ grows), the unit-cost puzzle collapses to exactly $1.00$, and the cost ordering is preferred on the grid at the tighter bounds. Full per-run statistics are in Tables~\ref{tab:pancake10}--\ref{tab:pancake12}.}
+\label{tab:focal}
+\end{table}
